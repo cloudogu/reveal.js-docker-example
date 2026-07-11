@@ -24,7 +24,7 @@
 to cloudogu/reveal.js-docker
 
 <div class="title-version">
-Version: 202512191031-0a5c5af
+Version: 202607112012-0a5c5af
 </div>
 
 
