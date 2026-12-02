@@ -1,7 +1,7 @@
 ![](https://cloudogu.com/assets/blog/2019/revealJS-711db5dd3e495fe26dda7ad44104542b1fceb456c11700a773a2f158bf2c8251.png)
 
 # reveal.js-docker-example
-[![Build Status](https://oss.cloudogu.com/jenkins/buildStatus/icon?job=cloudogu-github%2Freveal.js-docker-example%2Fmain)](https://oss.cloudogu.com/jenkins/blue/organizations/jenkins/cloudogu-github%2Freveal.js-docker-example/branches/) [![](https://img.shields.io/docker/image-size/cloudogu/reveal.js-example)](https://hub.docker.com/r/cloudogu/reveal.js-example)
+[![](https://img.shields.io/docker/image-size/cloudogu/reveal.js-example)](https://hub.docker.com/r/cloudogu/reveal.js-example)
 
 Advanced example of [cloudogu/reveal.js-docker](https://github.com/cloudogu/reveal.js-docker), 
 providing easy to use, opinionated reveal.js web apps - web-based slides/presentations.
@@ -59,7 +59,6 @@ See also our Blog Posts: Docs As Code - Continuous Delivery of Presentations wit
 You can view the latest version of the presentation 
 * [as web-based presentation](https://cloudogu.github.io/reveal.js-docker-example) and
 * as PDF [on the web](https://cloudogu.github.io/reveal.js-docker-example/pdf/Cloudogu%20-%20reveal.js-docker.pdf)
-  or [on Jenkins](https://oss.cloudogu.com/jenkins/job/cloudogu-github/job/reveal.js-docker-example/job/master/lastSuccessfulBuild/artifact/)
 
 With a git-based wiki such as [Smeagol](https://github.com/cloudogu/smeagol) 
 (see [Blog Post](https://cloudogu.com/blog/smeagol)) you can edit the slides conveniently from the browser. A change there will trigger the  the [Jenkins](https://jenkins.io/) pipeline that deploys to 
